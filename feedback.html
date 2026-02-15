@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bubbly-bg">
+  <div class="container">
+    <h1>💬 Feedback Form</h1>
+    <p class="subtitle">We’d love to hear your thoughts!</p>
+
+    <form id="feedbackForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <select id="rating" required>
+        <option value="">Rate the App</option>
+        <option value="Excellent">Excellent</option>
+        <option value="Good">Good</option>
+        <option value="Average">Average</option>
+      </select>
+      <textarea id="message" placeholder="Your suggestions..." rows="4" required></textarea>
+      <button type="submit">Submit Feedback</button>
+    </form>
+
+    <p id="thanksMessage" style="display:none; margin-top:20px; color:#6a5acd; font-weight:600;">
+      🎉 Thank you for your feedback, <span id="userName"></span>!
+    </p>
+
+    <h2 style="margin-top: 40px; color:#6a5acd;">📋 All Feedbacks</h2>
+    <div id="feedbackList" class="feedback-list">
+      <p style="color: gray;">No feedback submitted yet.</p>
+    </div>
+
+    <a href="index.html" class="btn secondary back">← Back to Home</a>
+  </div>
+
+  <script src="feedback.js"></script>
+</body>
+</html>
